@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Update golang.org/x/sys to v0.51.0.
+
 - Maintenance: check Go modules and GitHub Actions monthly with Dependabot.
 
 - Docs: F4HWN v7. The KISS TNC app and AXLink TNC load on Fusion v7 and on the APRS messenger

@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	go.bug.st/serial v1.8.0
-	golang.org/x/sys v0.45.0
+	golang.org/x/sys v0.51.0
 	golang.zx2c4.com/wireguard v0.0.0-20261006164505-2631ce99a06f
 	golang.zx2c4.com/wireguard/windows v1.1.1
 )

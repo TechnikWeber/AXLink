@@ -4,7 +4,8 @@ Background and reasons: [DECISIONS.md](DECISIONS.md). As of 2026-11-03.
 
 ## AXLink (PC)
 
-- [ ] Review monthly Dependabot proposals for Go modules and GitHub Actions. Test major upgrades separately.
+- [x] Review the first Go module update from Dependabot (golang.org/x/sys v0.51.0).
+- [ ] Review future Go module and GitHub Actions proposals monthly. Test major upgrades separately.
 
 - [ ] Hardware test with two UV-K1 once they arrive: [BENCH.md](BENCH.md) (twelve tests, from
       finding the radio to the chat with the messenger); also the transmit queue's limits (128
