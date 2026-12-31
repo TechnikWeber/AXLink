@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Maintenance: check Go modules and GitHub Actions monthly with Dependabot.
+
 - Docs: F4HWN v7. The KISS TNC app and AXLink TNC load on Fusion v7 and on the APRS messenger
   firmware from v0.4.0-beta.1, which carries the messenger and the app platform in one
   firmware; the Multiboot interim guide (`docs/MULTIBOOT_V6.md`) is gone. The quick start and
